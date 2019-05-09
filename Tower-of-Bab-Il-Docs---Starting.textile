@@ -1,3 +1,4 @@
+<pre><code>
 The most recent copy of this document can be obtained from the Tower of Bab-Il
 (http://minitrue.weyland-yutani.net/tower/index.html).
 
@@ -14,3 +15,4 @@ Start data Destination in record
 
 The initial equipment for each character is located from 7AD00 to 7AFFF (with
 an awful lot of unused space at the end filled with FFs).
+</code></pre>
