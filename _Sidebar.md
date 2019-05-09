@@ -17,4 +17,4 @@
 [World Map Triggers](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Map-Triggers)<br>
 [World Maps](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Maps)<br>
 [Yousei's FF4 Notes](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/Yousei's-FF4-Notes)<br>
- 
+h
