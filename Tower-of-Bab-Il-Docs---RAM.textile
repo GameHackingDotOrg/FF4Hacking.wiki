@@ -1,3 +1,4 @@
+<pre><code>
 Updates:
 10/01/2000 Added current slot pointers, egg data, Paladin slot, pending status
 anomalies, updated info on monster count arrays, a/v command notification,
@@ -128,3 +129,4 @@ Known RAM locations in battle
     and is made up of 0A 3C byte long entries.
 ED50-???? Some kind of palette data.
 F320      Determines visibility of party, FF:party hidden
+</code></pre>
