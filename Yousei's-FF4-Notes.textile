@@ -398,7 +398,7 @@ Character Name and Attack Indices:
 0x0003:5		"Event" moves in place even if not walking
 0x0003:6-7		Movement speed
 
-DTE Table (entries flagged with an asterisk aren't -really- DTE)
+DTE Table (entries flagged with an asterisk aren't <i>really</i> DTE)
 
 ---------
 
