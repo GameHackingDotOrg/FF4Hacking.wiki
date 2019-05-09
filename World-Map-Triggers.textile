@@ -1,15 +1,9 @@
 
 This info was put together by Lazy Bastard of GameHacking.org, with info and help from others as noted below.
 
-
-
-b0ardface said:
-	"World map triggers are the same format as indoor triggers, they're just located elsewhere I believe"
-	Pinkpuff said: "That's my understanding as well"
 	
 b0ardface said:
-	"Yep -- CFE60, first six bytes are offsets to overworld/underworld/moon, CFE66-CFFFF are the triggers"
-	"There appears to be no additional free room after the triggers to add more, so you'd have to change existing triggers or do a hack to expand that area backwards"
+	"CFE60, first six bytes are offsets to overworld/underworld/moon, CFE66-CFFFF are the triggers"
 
 chillyfeez said:
 	"World map triggers are preceded by six bytes indicating the offsets that begin overworld, underworld and moon, in that order."
