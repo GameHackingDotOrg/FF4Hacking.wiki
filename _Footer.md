@@ -1,1 +1,1 @@
-##  If you create a page, please add it to the [Sidebar](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/_Sidebar/_edit).
+##  If you create a new page, please add it to the [Sidebar](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/_Sidebar/_edit).
