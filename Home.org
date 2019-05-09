@@ -1,0 +1,12 @@
+FF4Hacking is a documentation project for Final Fantasy IV on SNES (originally referred to as Final Fantasy II in the US), for use primarily by ROM hackers.
+
+This documentation primarily concerns Final Fantasy II US v1.1 unheadered. However, this is not the case for some older documentation. In general, when information concerns something other than v1.1 unheadered, this will be specified at the top of the document.
+
+This Wiki is in the process of being populated and organized, so it may appear a bit messy at first. Please feel free to pitch in with beautification if you've been granted write access.
+
+____________________________________________________________________________
+
+* Tower of Bab-Il Docs
+|[[https://github.com/GameHackingDotOrg/FF4Hacking/wiki/Tower-of-Bab-Il-Docs---Attack-Sequences][Attack Sequences]]|[[https://github.com/GameHackingDotOrg/FF4Hacking/wiki/Tower-of-Bab-Il-Docs---Battle-Menus][Battle Menus]]|[[https://github.com/GameHackingDotOrg/FF4Hacking/wiki/Tower-of-Bab-Il-Docs---Character-ID][Character ID]]|
+|four|five|six|
+
