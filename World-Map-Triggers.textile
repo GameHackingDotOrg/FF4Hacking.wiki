@@ -1,3 +1,4 @@
+<pre><code>
 This info was put together by Lazy Bastard of GameHacking.org, with info and help from others as noted below.
 
 
@@ -176,3 +177,5 @@ Lunar Triggers:
 29 18 64 95 06		Lunar Tunnel, third entrance after arriving on the moon
 28 1C 64 09 19		Lunar Tunnel, fourth entrance after arriving on the moon
 21 27 65 0A 10		Hummingway Home
+
+</code></pre>
