@@ -1,3 +1,4 @@
+<pre><code>
 Updates:
 10/01/2000 Added the two previously unknown status bits: egg and covered
 status.
@@ -73,3 +74,4 @@ bit 7 (for armors) immunity to elements for which the bits are set, otherwise
 The bits of the second byte have the same meaning as the status byte at offset
 03. The bits of the third byte have the same meaning as the status byte at
 offset 04.
+</code></pre>
