@@ -10,6 +10,7 @@ RAM REFERENCES
 $001700				Index of the current world ($00 == overworld, $01 == underground, $02 == moon)
 $000EDB-$000FDB		Stores current world map tile properties
 $7F5C71				Beginning of Map data
+<br>
 
 ---------------------------------------------------------------------
 CODE
@@ -20,6 +21,7 @@ CODE
 07DC5-		(00FBC5-      ) Moon map loader
 
 AC8FA-		(15C6FA-      ) Routine that alters overworld map depending on events
+<br>
 
 ---------------------------------------------------------------------
 DATA
@@ -167,11 +169,13 @@ F0200-F021F	(1E8000-1E801F)	Pointers to Town Tile Graphic Data (add to 0xE8200, 
 
 F800A-F8013	(1EFE0A-1EFE13) Positions of Character Portraits on Menu Screen (x, y) (standard formation) (center, top, bottom, mid-top, mid-bottom)
 F8014-F801D	(1EFE14-1EFE1D)	Positions of Character Portraits on Menu Screen (x, y) (inverted formation) (center, top, bottom, mid-top, mid-bottom)
+<br>
 
 -----------------------------------------------------------------------------
 Other Points of Interest:
 
 913E1-914F9	(1291E1-1292F9)	Mist Events
+<br>
 
 -----------------------------------------------------------------------------
 
@@ -227,6 +231,7 @@ FE aa xx yy zz	Load map aa at position (xx, yy), zz & 0x80 == Underground/Moon
 FF			END
 
 Movement Codes
+<br>
 
 --------------
 x0				Move Up
