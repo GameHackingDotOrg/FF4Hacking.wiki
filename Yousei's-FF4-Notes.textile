@@ -131,8 +131,8 @@ A0800-A0AFF	(148600-1488FF)	World Map Tile Palette Pointers
 A0B00-A0C7F	(148900-148A7F)	World Map Palette Data
 A0C80-A0F7F	(148A80-148D7F)	World Map Tile Properties Data
 A0F80-A0FFF	(148D80-148DFF)	--
-A1000-A1FFF	(148E00-149DFF)	Town Map Tile Properties Data (*5)
-A2000-A5FFF	(149E00-14DDFF)	Town Map Tile Formation Data (*4)
+A1000-A1FFF	(148E00-149DFF)	Town Map Tile Properties Data <code>(*5)</code>
+A2000-A5FFF	(149E00-14DDFF)	Town Map Tile Formation Data <code>(*4)</code>
 A6000-A6FFF	(14DE00-14EDFF)	Town Map Palette Data
 
 A8200-A84FF	(158000-1582FF)	Town Trigger Pointers
