@@ -1,3 +1,4 @@
+<pre><code>
 Updates:
 9/3/2000 Header added, a few new spell/item effect subroutines added,
 elemental damage subroutines added.
@@ -346,4 +347,4 @@ This subroutine adjusts the elemental damage modifier for weaknesses:
 03:E138   LDA  #$04
 03:E13A   STA  $38FE    ;if so, set elemental damage to twice normal
 03:E13D   RTS
-
+</code></pre>
