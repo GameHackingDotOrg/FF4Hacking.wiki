@@ -1,4 +1,4 @@
-<pre><code></code></pre>The most recent copy of this document can be obtained from the Tower of Bab-Il
+<pre><code>The most recent copy of this document can be obtained from the Tower of Bab-Il
 (http://minitrue.weyland-yutani.net/tower/index.html).
 
 This document uses normal bit order (bit 0 is the least significant bit).
