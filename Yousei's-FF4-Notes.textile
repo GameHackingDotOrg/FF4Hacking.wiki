@@ -1,6 +1,6 @@
 ! IMPORTANT NOTE [by Lazy Bastard] - This info is from Yousei, who worked strictly with v1.0 headered. As such, all offsets are probably high by 0x200, and even then some of them may be wrong depending on where they are in the ROM, since v1.1 included code fixes that probably affected various offsets.
 
-Most things do indeed seem to be in the same places, and anyway this is a great resource for the basic concepts.
+Most things do indeed seem to be in the same places, and anyway this is a great resource.
 
 ---------------------------------------------------------------------
 RAM REFERENCES
