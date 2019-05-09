@@ -11,4 +11,9 @@
 [Spell Code](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/Tower-of-Bab-Il-Docs---Spell-Code)<br>
 [Spell Data](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/Tower-of-Bab-Il-Docs---Spell-Data)<br>
 [Starting](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/Tower-of-Bab-Il-Docs---Starting)<br>
-[Text Encoding](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/Tower-of-Bab-Il-Docs---Text-Encoding)
+[Text Encoding](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/Tower-of-Bab-Il-Docs---Text-Encoding)<br><br>
+
+# Miscellaneous<br>
+[World Map Triggers](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Map-Triggers)<br>
+[World Maps](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Maps)<br>
+[Yousei's FF4 Notes](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/Yousei's-FF4-Notes)
