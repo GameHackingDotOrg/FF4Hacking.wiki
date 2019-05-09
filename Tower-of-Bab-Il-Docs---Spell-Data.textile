@@ -1,3 +1,4 @@
+<pre><code>
 Updates:
 10/01/2000 Uncertain bit 4 of byte 0 clarified. Mystery bit 7 of byte 4 added.
 Byte 2 speculation added. Information on numerous effect subroutines added.
@@ -369,3 +370,4 @@ For all entries past BF, all six bytes of the effect table are 0 (and the name
 all FFs/spaces). However, these "spells" aren't unused (and therefore
 available for the creation of new spells); bytes greater than BF have special
 meaning to the attack sequence executor.
+</code></pre>
