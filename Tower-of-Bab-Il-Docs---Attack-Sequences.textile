@@ -1,4 +1,4 @@
-The most recent copy of this document can be obtained from the Tower of Bab-Il
+<pre><code></code></pre>The most recent copy of this document can be obtained from the Tower of Bab-Il
 (http://minitrue.weyland-yutani.net/tower/index.html).
 
 This document uses normal bit order (bit 0 is the least significant bit).
@@ -134,3 +134,4 @@ based on whether they were reflexes or standard attacks. And I'd use offset
 tables to reduce the loading time (not to mention make hacking the game
 easier!) Some day I may in fact do all this and release an IPS patch with the
 improved code, but don't hold your breath.
+</code></pre>
