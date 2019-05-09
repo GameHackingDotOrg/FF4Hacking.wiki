@@ -9,7 +9,7 @@ Due to the nature of this document, notes will tend to be out of order (Note 2 m
 |0x000302|$00:8302|_set_movement_speed|Aexoden
 |0x00A3EB|$01:A3EB|Maximum quantity of any item in inventory (Note 3)|Lazy Bastard
 |0x01C977|$03:C977|Number of arrows decremented by firing an arrow (Note 2)|Rynzer
-|0x0CFE60 - 0x0CFFFF|$19:FE60 - $19:FFFF|World map triggers (Note 1)|? b0ardface ?
+|0x0CFE60 - 0x0CFFFF|$19:FE60 - $19:FFFF|World map triggers (Note 1)|Yousei
 
 
 --------------------------
