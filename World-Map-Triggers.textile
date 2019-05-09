@@ -130,8 +130,8 @@ DA C7 84 14 1F		Mount Ordeals
 69 D8 06 10 1F		Agart, bottom right
 D2 82 04 11 1E		Silvera (Mythril Town)
 DB 88 A0 07 14		Adamant (Adamant Isle Grotto)
-21 DB B5 0C 05		Tower of Babil (unused?)
-22 DB C0 8C 11		Tower of Babil (unused?)
+21 DB B5 0C 05		Tower of Babil, left (unused?)
+22 DB C0 8C 11		Tower of Babil, right (unused?)
 E4 2F CF 08 0B		Fabul Chocobo Forest
 D5 D1 D1 08 0B		Mount Ordeals Chocobo Forest
 59 A3 D2 08 0B		Baron Chocobo Forest
