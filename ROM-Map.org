@@ -2,7 +2,7 @@ This document will contain a map of the Final Fantasy II US v1.1 unheadered ROM,
 
 Due to the nature of this document, notes will tend to be out of order (Note 2 may show up in the ROM map table before Note 1, for example).
 
-* ROM Map
+** ROM Map
 
 |Binary Address|LoROM Address|Description|Discovered By
 |---+---+-----|
@@ -14,7 +14,7 @@ Due to the nature of this document, notes will tend to be out of order (Note 2 m
 
 --------------------------
 
-*Notes:*
+** Notes:
 1. See the page on [[https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Map-Triggers][World Map Triggers]] for details.
 2. Changing this from its default value of 1 to a value of 0 will make any acquired arrows infinite.
 3. Increasing this from its default value will allow you to carry more than 99 of a given item in any inventory slot, but you'll need to alter the routine responsible for displaying the correct character tiles if you want to be able to read any quantities over 99.
