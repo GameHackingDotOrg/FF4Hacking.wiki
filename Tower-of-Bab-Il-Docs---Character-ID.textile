@@ -1,3 +1,4 @@
+<pre><code>
 Updates:
 9/3/2000 Header added
 
@@ -35,3 +36,4 @@ id Who                Leaves
 14 Kain               ----
 15 Golbez             never joins
 16 Anna               never joins
+</code></pre>
