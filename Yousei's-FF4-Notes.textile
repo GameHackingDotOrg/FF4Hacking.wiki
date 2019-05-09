@@ -229,11 +229,12 @@ FC xx
 FD xx			Play visual effect xx
 FE aa xx yy zz	Load map aa at position (xx, yy), zz & 0x80 == Underground/Moon
 FF			END
-
-Movement Codes
 <br>
 
 --------------
+
+Movement Codes
+
 x0				Move Up
 x1				Move Right
 x2				Move Down
@@ -250,6 +251,7 @@ xC				Special Move #4
 xD				Special Move #5
 xE				Special Move #6
 xF				Special Move #7
+<br>
 
 --------------------------
 
@@ -268,6 +270,7 @@ Menu Items:
 ......			Item Text
 				(Terminated by 0x00 -- end of menu)
 				(Terminated by 0x01 -- more items follow)
+<br>
 
 --------------------------
 
@@ -405,6 +408,7 @@ Character Name and Attack Indices:
 0x0003:6-7		Movement speed
 
 DTE Table (entries flagged with an asterisk aren't <i>really</i> DTE)
+<br>
 
 ---------
 
