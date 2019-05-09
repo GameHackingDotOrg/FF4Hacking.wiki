@@ -1,0 +1,20 @@
+This document will contain a map of the Final Fantasy II US v1.1 unheadered ROM, which will be updated as more is discovered or shared by various hackers. Please see Notes at the bottom of this document as applicable.
+
+Due to the nature of this document, notes will tend to be out of order (Note 2 may show up in the ROM map table before Note 1, for example).
+
+* ROM Map
+
+|Binary Address|LoROM Address|Description|Discovered By
+|---+---+-----|
+|0x000302|$00:8302|_set_movement_speed|Aexoden
+|0x00A3EB|$01:A3EB|Maximum quantity of any item in inventory (Note 3)|Lazy Bastard
+|0x01C977|$03:C977|Number of arrows decremented by firing an arrow (Note 2)|Rynzer
+|0x0CFE60 - 0x0CFFFF|$19:FE60 - $19:FFFF|World map triggers (Note 1)|? b0ardface ?
+
+
+--------------------------
+
+*Notes:*
+1. See the page on [[https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Map-Triggers][World Map Triggers]] for details.
+2. Changing this from its default value of 1 to a value of 0 will make any acquired arrows infinite.
+3. Increasing this from its default value will allow you to carry more than 99 of a given item in any inventory slot, but you'll need to alter the routine responsible for displaying the correct character tiles if you want to be able to read any quantities over 99.
