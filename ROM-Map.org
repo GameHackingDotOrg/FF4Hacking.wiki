@@ -17,4 +17,4 @@ Due to the nature of this document, notes will tend to be out of order (Note 2 m
 ** Notes:
 1. See the page on [[https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Map-Triggers][World Map Triggers]] for details.
 2. Changing this from its default value of 1 to a value of 0 will make any acquired arrows infinite.
-3. Increasing this from its default value will allow you to carry more than 99 of a given item in any inventory slot, but you'll need to alter the routine responsible for displaying the correct character tiles if you want to be able to read any quantities over 99.
+3. Increasing this from its default value will allow you to carry more than 99 of a given item in any inventory slot, but you'll need to alter the routine responsible for displaying the correct character tiles if you want to be able to read any quantities over 99 in-game (otherwise they'll show up as a garbled mess).
