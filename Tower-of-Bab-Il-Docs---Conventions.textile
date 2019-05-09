@@ -1,3 +1,4 @@
+<pre><code>
 Updates:
 9/3/2000 Header added, bit numbering section rewritten
 
@@ -33,3 +34,4 @@ registers are to be accessed.
 Please be aware that two different versions of the FF2 ROM were produced; the
 information contained on this page pertains to version 1.0 (known to Game
 Genie owners as version "A").
+</code></pre>
