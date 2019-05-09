@@ -1,2 +1,3 @@
 FF4Hacking is a documentation project for Final Fantasy IV on SNES (originally referred to as Final Fantasy II in the US), for use primarily by ROM hackers.
 
+This documentation primarily concerns Final Fantasy II US v1.1 unheadered. However, this is not the case for some older documentation. In general, when information concerns something other than v1.1 unheadered, this will be specified at the top of the document.
