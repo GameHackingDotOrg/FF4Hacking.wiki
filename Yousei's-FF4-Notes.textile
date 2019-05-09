@@ -4,6 +4,7 @@ Most things do indeed seem to be in the same places, and anyway this is a great 
 
 ---------------------------------------------------------------------
 RAM REFERENCES
+
 ---------------------------------------------------------------------
 $001700				Index of the current world ($00 == overworld, $01 == underground, $02 == moon)
 $000EDB-$000FDB		Stores current world map tile properties
@@ -11,6 +12,7 @@ $7F5C71				Beginning of Map data
 
 ---------------------------------------------------------------------
 CODE
+
 ---------------------------------------------------------------------
 07CEA-		(00FAEA-      )	Overworld map loader
 07D78-		(00FB78-      ) Underground map loader
@@ -20,6 +22,7 @@ AC8FA-		(15C6FA-      ) Routine that alters overworld map depending on events
 
 ---------------------------------------------------------------------
 DATA
+
 ---------------------------------------------------------------------
 
 09410-09419	(019210-019219) Positions of Characters on Menu Screens (x, y) (center, top, bottom, mid-top, mid-bottom)
@@ -223,6 +226,7 @@ FE aa xx yy zz	Load map aa at position (xx, yy), zz & 0x80 == Underground/Moon
 FF			END
 
 Movement Codes
+
 --------------
 x0				Move Up
 x1				Move Right
@@ -395,6 +399,7 @@ Character Name and Attack Indices:
 0x0003:6-7		Movement speed
 
 DTE Table (entries flagged with an asterisk aren't -really- DTE)
+
 ---------
 
 80*	0			A0	yo			C0*	'			E0	ot
