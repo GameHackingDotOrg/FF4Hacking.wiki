@@ -2,7 +2,6 @@
 
 Most things do indeed seem to be in the same places, and anyway this is a great resource.
 
-<pre><code>
 ---------------------------------------------------------------------
 RAM REFERENCES
 ---------------------------------------------------------------------
@@ -445,4 +444,3 @@ DTE Table (entries flagged with an asterisk aren't -really- DTE)
 0x007DCD	BF 01 84 16	LDA $168401, X
 0x007DD5	BF 80 E1 16	LDA $16E180, X			Moon data? ($16E180 == 0xB6380)
 0x007DDE	BF 81 E1 16	LDA $16E181, X			[New location:  $248000 == 0x120200]
-</code></pre>
