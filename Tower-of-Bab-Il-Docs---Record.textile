@@ -1,4 +1,4 @@
-Updates:
+<pre><code>Updates:
 10/01/2000 Added a bit of information about the speed data.
 
 The most recent copy of this document can be obtained from the Tower of Bab-Il
@@ -99,3 +99,4 @@ Offset Meaning
 71-72  unknown
 73     **item byte***
 74-7F  unknown
+</code></pre>
