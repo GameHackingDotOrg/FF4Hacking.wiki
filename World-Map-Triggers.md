@@ -1,5 +1,5 @@
 This info was put together by Lazy Bastard of GameHacking.org, with info and help from others as noted below.
-
+<br><br><br>
 	
 b0ardface said:
 	"CFE60, first six bytes are offsets to overworld/underworld/moon, CFE66-CFFFF are the triggers"
@@ -13,32 +13,32 @@ chillyfeez said:
 	"And the back half of mist (town)"
 	"Also in the underworld, there are several trigger points for the tanks to attack the tower, easily repurposed"
 
-
-Per b0ardface's info above, this means that the trigger data for the overworld map is:
+<br><br>
+Per b0ardface's info above, this means that the trigger data for the overworld map is:<br>
 `65 9C 24 10 1E 66 9C 24 10 1E 65 9D 24 10 1E 66 9D 24 10 1E 64 9D 00 10 1E 64 9E 00 10 1E 67 9D 00 10 1E 67 9E 00 10 1E 4C 84 6C 02 1C 54 77 6C 9B 03 60 77 01 43 10 61 77 01 DC 10 7D 68 02 0F 1E 8A 53 6F 1A 1D 8A 4D 73 98 09 86 48 74 90 09 7D 42 76 90 0B 77 3E FF 10 00 76 3A 25 10 1E 77 3A 25 10 1E 76 39 25 10 1E 77 39 25 10 1E 88 38 77 8F 04 98 31 7E 0F 1C A0 31 80 15 1E D6 3A 26 0F 1D D7 3A 26 0F 1D D6 39 26 0F 1D D7 39 26 0F 1D DD 38 FF 2B 00 9A C7 03 10 1F 9B C7 03 10 1F DA C7 84 14 1F 22 52 27 10 1D 23 52 27 10 1D 22 51 27 10 1D 23 51 27 10 1D 23 53 05 10 1C 23 54 05 10 1C 24 54 05 10 1C 4A 35 8C 85 07 2D EB 28 10 1F 2E EB 28 10 1F 2D EC 28 10 1F 2E EC 28 10 1F 18 E7 C7 8A 04 68 D7 06 10 1F 69 D8 06 10 1F D2 82 04 11 1E DB 88 A0 07 14 21 DB B5 0C 05 22 DB C0 8C 11 E4 2F CF 08 0B D5 D1 D1 08 0B 59 A3 D2 08 0B 22 65 D3 08 0B 56 4F D4 08 0B 29 35 21 08 1E`
 
-...and the trigger data for the underworld map is:
+...and the trigger data for the underworld map is:<br>
 `63 52 07 0F 1E 64 52 07 0F 1E 63 51 07 0F 1E 64 51 07 0F 1E 5B 53 0F 03 0E 30 0F FF 58 00 31 0F FF 58 00 68 7B 00 06 0B 3E 79 01 11 1B 3F 79 01 11 1B 3F 7A 01 11 1B 0D 0E 45 90 02 2E 6D 44 04 0A 1B 56 36 91 0A 37 14 FF 36 00 36 11 FF 36 00 33 10 FF 36 00`
 
-...and the trigger data for the lunar map is:
+...and the trigger data for the lunar map is:<br>
 `3D 17 5A 88 07 1C 19 60 10 1C 12 14 63 0C 1E 12 0E 63 93 05 29 18 64 95 06 28 1C 64 09 19 21 27 65 0A 10`
-
-
-
-Also, Yousei's notes (for headered v1.0) state:
-`D0060-D0065`       World Trigger Pointers
+<br>
+<br>
+<br>
+Also, Yousei's notes (for headered v1.0) state:<br>
+`D0060-D0065`       World Trigger Pointers<br>
 `D0066-D01FF`       World Trigger Data (*2)
 
-So subtracting 0x200 for the header, these would be:
-`CFE60-CFE65`         World Trigger Pointers
+So subtracting 0x200 for the header, these would be:<br>
+`CFE60-CFE65`         World Trigger Pointers<br>
 `CFE66-CFFFF`         World Trigger Data (*2)
-	
-	
-	
+<br>
+<br>
+<br>
 The data (above) is in five-byte pieces.
-
-
-
+<br>
+<br>
+<br>
 
 
 
