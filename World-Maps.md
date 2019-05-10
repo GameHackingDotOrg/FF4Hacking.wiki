@@ -12,7 +12,22 @@ There are 64 total colors available for rendering World Maps, stored as 16-bit c
 
 World Maps use tilesets of 128 16x16 tiles, made up of 4 characters each.  A table of 512 bytes defines the characters that make up each tile, but the character references are interleaved.  The first 128 bytes are the upper-left character of each tile, the next 128 bytes are the upper-right character, then the lower-left, and finally the lower-right.
 
-Additionally, each of the 128 tiles has a set of flags that define in-game properties of the tile, such as whether it can be walked on or landed on with the airship, etc.
+Additionally, each of the 128 tiles has a set of flags that define in-game properties of the tile, such as whether it can be walked on or landed on with the airship, etc.  "Walk Plateau" is used to prevent the player from walking directly from a plateau tile to a ground tile.  For the "ramp" tile on the Moon, both the Walk and Walk Plateau bits are set, so the player can walk from the ground onto the ramp or from the ramp onto the plateau.  "Obscures Half" means the player character is half obscured by forest/water/etc.
+
+| Property           | Bit      |
+| ------------------ | -------- |
+| Walk               | `0x0001` |
+| Chocobo Walk       | `0x0002` |
+| Black Chocobo Fly  | `0x0004` |
+| Black Chocobo Land | `0x0008` |
+| Hovercraft         | `0x0010` |
+| Airship Fly        | `0x0020` |
+| Walk Plateau       | `0x0040` |
+| Big Whale Fly      | `0x0080` |
+| Obscures Half      | `0x0800` |
+| Airship Land       | `0x1000` |
+| Enemies Present    | `0x4000` |
+| Trigger            | `0x8000` |
 
 ### Tile Data Offsets
 
