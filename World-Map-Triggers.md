@@ -82,98 +82,98 @@ Note: Teleport triggers must use the coordinates of a trigger-type tile. Using a
 
 
 
-Overworld Triggers:
+Overworld Triggers:<br><br>
 
-65 9C 24 10 1E		Baron Castle, top left
-66 9C 24 10 1E		Baron Castle, top right
-65 9D 24 10 1E		Baron Castle, bottom left
-66 9D 24 10 1E		Baron Castle, bottom right
-64 9D 00 10 1E		Baron Town, top left
-64 9E 00 10 1E		Baron Town, bottom left
-67 9D 00 10 1E		Baron Town, top right
-67 9E 00 10 1E		Baron Town, bottom right
-4C 84 6C 02 1C		Misty Cave, south entrance
-54 77 6C 9B 03		Misty Cave, north entrance
-60 77 01 43 10		Village Mist, left
-61 77 01 DC 10		Village Mist, right
-7D 68 02 0F 1E		Kaipo
-8A 53 6F 1A 1D		Watery Pass, south entrance
-8A 4D 73 98 09		Watery Pass, plateau, south entrance
-86 48 74 90 09		Watery Pass, plateau, north entrance
-7D 42 76 90 0B		Watery Pass, north entrance
-77 3E FF 10 00		Damcyan bombing event
-76 3A 25 10 1E		Damcyan, bottom left
-77 3A 25 10 1E		Damcyan, bottom right
-76 39 25 10 1E		Damcyan, top left
-77 39 25 10 1E		Damcyan, top right
-88 38 77 8F 04		Antlion Cave
-98 31 7E 0F 1C		Mt. Hobs, west entrance
-A0 31 80 15 1E		Mt. Hobs, east entrance
-D6 3A 26 0F 1D		Fabul, bottom left
-D7 3A 26 0F 1D		Fabul, bottom right
-D6 39 26 0F 1D		Fabul, top left
-D7 39 26 0F 1D		Fabul, top right
-DD 38 FF 2B 00		Fabul dock
-9A C7 03 10 1F		Mysidia, left
-9B C7 03 10 1F		Mysidia, right
-DA C7 84 14 1F		Mount Ordeals
-22 52 27 10 1D		Toroia Castle, bottom left
-23 52 27 10 1D		Toroia Castle, bottom right
-22 51 27 10 1D		Toroia Castle, top left
-23 51 27 10 1D		Toroia Castle, top right
-23 53 05 10 1C		Toroia Town, top
-23 54 05 10 1C		Toroia Town, bottom left
-24 54 05 10 1C		Toroia Town, bottom right
-4A 35 8C 85 07		Cave Magnes
-2D EB 28 10 1F		Eblan, top left
-2E EB 28 10 1F		Eblan, top right
-2D EC 28 10 1F		Eblan, bottom left
-2E EC 28 10 1F		Eblan, bottom right
-18 E7 C7 8A 04		Cave Eblan
-68 D7 06 10 1F		Agart, top left
-69 D8 06 10 1F		Agart, bottom right
-D2 82 04 11 1E		Silvera (Mythril Town)
-DB 88 A0 07 14		Adamant (Adamant Isle Grotto)
-21 DB B5 0C 05		Tower of Babil, left (unused)
-22 DB C0 8C 11		Tower of Babil, right (unused)
-E4 2F CF 08 0B		Fabul Chocobo Forest
-D5 D1 D1 08 0B		Mount Ordeals Chocobo Forest
-59 A3 D2 08 0B		Baron Chocobo Forest
-22 65 D3 08 0B		Toroia Chocobo Forest (south of Toroia)
-56 4F D4 08 0B		Island Chocobo Forest (east of Toroia)
-29 35 21 08 1E		Black Chocobo Forest
+65 9C 24 10 1E		Baron Castle, top left<br>
+66 9C 24 10 1E		Baron Castle, top right<br>
+65 9D 24 10 1E		Baron Castle, bottom left<br>
+66 9D 24 10 1E		Baron Castle, bottom right<br>
+64 9D 00 10 1E		Baron Town, top left<br>
+64 9E 00 10 1E		Baron Town, bottom left<br>
+67 9D 00 10 1E		Baron Town, top right<br>
+67 9E 00 10 1E		Baron Town, bottom right<br>
+4C 84 6C 02 1C		Misty Cave, south entrance<br>
+54 77 6C 9B 03		Misty Cave, north entrance<br>
+60 77 01 43 10		Village Mist, left<br>
+61 77 01 DC 10		Village Mist, right<br>
+7D 68 02 0F 1E		Kaipo<br>
+8A 53 6F 1A 1D		Watery Pass, south entrance<br>
+8A 4D 73 98 09		Watery Pass, plateau, south entrance<br>
+86 48 74 90 09		Watery Pass, plateau, north entrance<br>
+7D 42 76 90 0B		Watery Pass, north entrance<br>
+77 3E FF 10 00		Damcyan bombing event<br>
+76 3A 25 10 1E		Damcyan, bottom left<br>
+77 3A 25 10 1E		Damcyan, bottom right<br>
+76 39 25 10 1E		Damcyan, top left<br>
+77 39 25 10 1E		Damcyan, top right<br>
+88 38 77 8F 04		Antlion Cave<br>
+98 31 7E 0F 1C		Mt. Hobs, west entrance<br>
+A0 31 80 15 1E		Mt. Hobs, east entrance<br>
+D6 3A 26 0F 1D		Fabul, bottom left<br>
+D7 3A 26 0F 1D		Fabul, bottom right<br>
+D6 39 26 0F 1D		Fabul, top left<br>
+D7 39 26 0F 1D		Fabul, top right<br>
+DD 38 FF 2B 00		Fabul dock<br>
+9A C7 03 10 1F		Mysidia, left<br>
+9B C7 03 10 1F		Mysidia, right<br>
+DA C7 84 14 1F		Mount Ordeals<br>
+22 52 27 10 1D		Toroia Castle, bottom left<br>
+23 52 27 10 1D		Toroia Castle, bottom right<br>
+22 51 27 10 1D		Toroia Castle, top left<br>
+23 51 27 10 1D		Toroia Castle, top right<br>
+23 53 05 10 1C		Toroia Town, top<br>
+23 54 05 10 1C		Toroia Town, bottom left<br>
+24 54 05 10 1C		Toroia Town, bottom right<br>
+4A 35 8C 85 07		Cave Magnes<br>
+2D EB 28 10 1F		Eblan, top left<br>
+2E EB 28 10 1F		Eblan, top right<br>
+2D EC 28 10 1F		Eblan, bottom left<br>
+2E EC 28 10 1F		Eblan, bottom right<br>
+18 E7 C7 8A 04		Cave Eblan<br>
+68 D7 06 10 1F		Agart, top left<br>
+69 D8 06 10 1F		Agart, bottom right<br>
+D2 82 04 11 1E		Silvera (Mythril Town)<br>
+DB 88 A0 07 14		Adamant (Adamant Isle Grotto)<br>
+21 DB B5 0C 05		Tower of Babil, left (unused)<br>
+22 DB C0 8C 11		Tower of Babil, right (unused)<br>
+E4 2F CF 08 0B		Fabul Chocobo Forest<br>
+D5 D1 D1 08 0B		Mount Ordeals Chocobo Forest<br>
+59 A3 D2 08 0B		Baron Chocobo Forest<br>
+22 65 D3 08 0B		Toroia Chocobo Forest (south of Toroia)<br>
+56 4F D4 08 0B		Island Chocobo Forest (east of Toroia)<br>
+29 35 21 08 1E		Black Chocobo Forest<br>
+<br>
+<br>
+<br>
+Underworld Triggers:<br><br>
 
+63 52 07 0F 1E		Dwarven Castle, bottom left<br>
+64 52 07 0F 1E		Dwarven Castle, bottom right<br>
+63 51 07 0F 1E		Dwarven Castle, top left<br>
+64 51 07 0F 1E		Dwarven Castle, top right<br>
+5B 53 0F 03 0E		Dwarven Castle cave exit<br>
+30 0F FF 58 00		Tower of Bab-Il, left<br>
+31 0F FF 58 00		Tower of Bab-Il, right<br>
+68 7B 00 06 0B		Kokkol's Smithy (Kokkol's Forge)<br>
+3E 79 01 11 1B		Tomra, top left<br>
+3F 79 01 11 1B		Tomra, top right<br>
+3F 7A 01 11 1B		Tomra, bottom<br>
+0D 0E 45 90 02		Sylvan Cave<br>
+2E 6D 44 04 0A		Sealed Cave<br>
+1B 56 36 91 0A		Land of Monsters (Feymarch)<br>
+37 14 FF 36 00		Tanks firing, first trigger (south-most)<br>
+36 11 FF 36 00		Tanks firing, second trigger (middle)<br>
+33 10 FF 36 00		Tanks firing, third trigger (north-most)<br>
+<br>
+<br>
+<br>
+Lunar Triggers:<br><br>
 
-
-Underworld Triggers:
-
-63 52 07 0F 1E		Dwarven Castle, bottom left
-64 52 07 0F 1E		Dwarven Castle, bottom right
-63 51 07 0F 1E		Dwarven Castle, top left
-64 51 07 0F 1E		Dwarven Castle, top right
-5B 53 0F 03 0E		Dwarven Castle cave exit
-30 0F FF 58 00		Tower of Bab-Il, left
-31 0F FF 58 00		Tower of Bab-Il, right
-68 7B 00 06 0B		Kokkol's Smithy (Kokkol's Forge)
-3E 79 01 11 1B		Tomra, top left
-3F 79 01 11 1B		Tomra, top right
-3F 7A 01 11 1B		Tomra, bottom
-0D 0E 45 90 02		Sylvan Cave
-2E 6D 44 04 0A		Sealed Cave
-1B 56 36 91 0A		Land of Monsters (Feymarch)
-37 14 FF 36 00		Tanks firing, first trigger (south-most)
-36 11 FF 36 00		Tanks firing, second trigger (middle)
-33 10 FF 36 00		Tanks firing, third trigger (north-most)
-
-
-
-Lunar Triggers:
-
-3D 17 5A 88 07		Cave Bahamut
-1C 19 60 10 1C		Crystal Palace
-12 14 63 0C 1E		Lunar Tunnel, first entrance after arriving on the moon
-12 0E 63 93 05		Lunar Tunnel, second entrance after arriving on the moon
-29 18 64 95 06		Lunar Tunnel, third entrance after arriving on the moon
-28 1C 64 09 19		Lunar Tunnel, fourth entrance after arriving on the moon
-21 27 65 0A 10		Hummingway Home
-
+3D 17 5A 88 07		Cave Bahamut<br>
+1C 19 60 10 1C		Crystal Palace<br>
+12 14 63 0C 1E		Lunar Tunnel, first entrance after arriving on the moon<br>
+12 0E 63 93 05		Lunar Tunnel, second entrance after arriving on the moon<br>
+29 18 64 95 06		Lunar Tunnel, third entrance after arriving on the moon<br>
+28 1C 64 09 19		Lunar Tunnel, fourth entrance after arriving on the moon<br>
+21 27 65 0A 10		Hummingway Home<br>
+<br>
