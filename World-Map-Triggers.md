@@ -25,7 +25,7 @@ Per b0ardface's info above, this means that the trigger data for the overworld m
 <br>
 <br>
 <br>
-Also, Yousei's notes (for headered v1.0) state:<br>
+Also, [Yousei's notes](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/Yousei's-FF4-Notes) (for headered v1.0) state:<br>
 `D0060-D0065`       World Trigger Pointers<br>
 `D0066-D01FF`       World Trigger Data (*2)
 
