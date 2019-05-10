@@ -10,6 +10,9 @@ Due to the nature of this document, notes will tend to be out of order (Note 2 m
 |0x00030C|$00:830C|vehicle_speed_data|Aexoden
 |0x00A3EB|$01:A3EB|Maximum quantity of any item in inventory (Note 3)|Lazy Bastard
 |0x01C977|$03:C977|Number of arrows decremented by firing an arrow (Note 2)|Rynzer
+|0x0A0900 - 0x0A097F|$14:8900 - $14:897F|Overworld Overall Palette|Entroper
+|0x0A0980 - 0x0A09FF|$14:8980 - $14:89FF|Underworld Overall Palette|Entroper
+|0x0A0A00 - 0x0A0A7F|$14:8A00 - $14:8A7F|Lunar Overall Palette|Entroper
 |0x0CFE60 - 0x0CFFFF|$19:FE60 - $19:FFFF|World map triggers (Note 1)|Yousei
 |0x0E8000 - 0x0E9FFF|$1D:8000 - $1D:9FFF|Overworld CHR Graphics|Entroper
 |0x0EA000 - 0x0EBFFF|$1D:A000 - $1D:BFFF|Underworld CHR Graphics|Entroper
