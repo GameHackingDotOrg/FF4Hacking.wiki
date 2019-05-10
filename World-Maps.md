@@ -1,10 +1,28 @@
 **Note: All ROM offsets in this document are hexadecimal offsets into an unheadered v1.1 ROM.**
 
-## Tile Formations
+The Overworld, Underworld, and Moon maps are encoded and rendered the same way, and are thus referred to as "World Maps".
+
+## Tile Graphics
+
+Graphics data consists of 8x8 blocks of pixels called characters.  Pixels are 4 bits (4bpp), so each character is 32 bytes in length.  The low-order bits are the "first" pixel, and the high-order bits the "second" pixel in each byte.  Each World Map uses 256 characters, for a total of 8 KiB of graphics.
+
+There are 64 total colors available for rendering World Maps, stored as 16-bit color values in the format `xbbbbbgggggrrrrr` (the high bit is ignored).  Each character uses 16 consecutive colors from the overall palette.  One byte per character specifies the offset of the first color for that character, and the other 15 follow.  Note, Mode 7 allows for 256 total colors, but the rest of the colors are used for other things, like the player's character, airships, triggered event sprites, etc.
+
+### Tile Formations
+
+World Maps use tilesets of 128 16x16 tiles, made up of 4 characters each.  A table of 512 bytes defines the characters that make up each tile, but the character references are interleaved.  The first 128 bytes are the upper-left character of each tile, the next 128 bytes are the upper-right character, then the lower-left, and finally the lower-right.
+
+Additionally, each of the 128 tiles has a set of flags that define in-game properties of the tile, such as whether it can be walked on or landed on with the airship, etc.
+
+### Tile Data Offsets
+
+| Map | CHR Graphics (8&nbsp;KiB) | Overall Palette (128&nbsp;bytes) | CHR Palettes (256&nbsp;bytes) | Tile Formations (512&nbsp;bytes) | Tile Properties (256&nbsp;bytes) |
+| --- | -------------------- | --------------------------- | ------------------------ | --------------------------- | --------------------------- |
+| Overworld  | `0x0E8000` | `0x0A0900` | `0x0A0600` | `0x0A0000` | `0x0A0A80` |
+| Underworld | `0x0EA000` | `0x0A0980` | `0x0A0700` | `0x0A0200` | `0x0A0B80` |
+| Moon       | `0x0EC000` | `0x0A0A00` | `0x0A0800` | `0x0A0400` | `0x0A0C80` |
 
 ## Tilemap Encoding
-
-The Overworld, Underworld, and Moon maps are encoded and rendered the same way, and are thus referred to as "World Maps".
 
 World Maps use Run-Length Encoding (RLE), but unlike Dungeon Maps, they are compressed one row at a time, as the SNES does not have enough memory to decompress the entire map at once.  Pointers to the beginning of each row are stored at the beginning of the map data for each World Map.  Each 2-byte row pointer is an offset from the beginning of the tilemap data itself, i.e. `0x0000` is the very beginning of the tilemap (this differs from the FF1 World Map, where the pointers are actual addresses into the world map's ROM bank).
 
