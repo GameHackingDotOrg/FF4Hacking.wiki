@@ -76,7 +76,7 @@ For example, here is the Damcyan Bombing event:<br>
 77 3E FF 10 00<br>
 It's located at X coordinate 0x77, Y coordinate 0x3E, it's an event (0xFF), its event code is 0x10 (Damcyan Bombing event), and the last byte is unused because it's an event trigger.<br>
 
-Note: Teleport triggers must use the coordinates of a trigger-type tile. Using a tool like "FF4MapEdit":https://github.com/Entroper/FF4MapEdit, you can view which tiles are trigger-type tiles (in that app, they're called "Entrance" tiles). These are analogous to the trigger tiles seen in "ff4kster":https://www.romhacking.net/utilities/914/ with a red square around them or red symbols in the middle of them.
+Note: Teleport triggers must use the coordinates of a trigger-type tile. Using a tool like [FF4MapEdit](https://github.com/Entroper/FF4MapEdit), you can view which tiles are trigger-type tiles (in that app, they're called "Entrance" tiles). These are analogous to the trigger tiles seen in [ff4kster](https://www.romhacking.net/utilities/914/) with a red square around them or red symbols in the middle of them.
 
 **********
 
