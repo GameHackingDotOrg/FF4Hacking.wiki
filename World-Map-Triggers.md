@@ -45,7 +45,7 @@ The data (above) is in five-byte pieces.
 
 **********
 
-Distilling the data I got from b0ardface and Aexoden above, and adding what I figured out with a hex editor, Yousei's editor, and Pinkpuff's ff4kster:<br>
+Distilling the data I got from b0ardface and Aexoden above, and adding what I figured out with a hex editor, Yousei's editor, and Pinkpuff's ff4kster:<br><br>
 
 The data for world map triggers is at CFE60-CFFFF.<br>
 The first six bytes at CFE60 contain the relative offsets (from CFE66) for Overworld, Underworld, and Lunar world maps:<br>
@@ -55,6 +55,7 @@ The Underworld map trigger data starts at CFF88, so its relative offset is 0x012
 The Lunar map trigger data starts at CFFDD, so its relative offset is 0x0177.<br>
 (these offsets are relative to the beginning of this trigger data, at 0xCFE66)<br>
 Each trigger is five bytes in size.<br>
+<br>
 For example, here's the one for Cave Magnes:<br>
 `4A 35 8C 85 07`<br>
 According to Yousei's editor, it's at x74, y53. In hex, that's 4A, 35.<br>
