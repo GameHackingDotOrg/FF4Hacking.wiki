@@ -80,8 +80,8 @@ Note: Teleport triggers must use the coordinates of a trigger-type tile. Using a
 
 **********
 
-
-
+<br>
+<br>
 Overworld Triggers:<br><br>
 
 `65 9C 24 10 1E` Baron Castle, top left<br>
