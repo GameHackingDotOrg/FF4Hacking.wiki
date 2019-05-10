@@ -47,34 +47,34 @@ The data (above) is in five-byte pieces.
 
 Distilling the data I got from b0ardface and Aexoden above, and adding what I figured out with a hex editor, Yousei's editor, and Pinkpuff's ff4kster:<br>
 
-The data for world map triggers is at CFE60-CFFFF.
-The first six bytes at CFE60 contain the relative offsets (from CFE66) for Overworld, Underworld, and Lunar world maps:
-`00 00 22 01 77 01`
-The Overworld map trigger data starts at CFE66, so its relative offset is 0.
-The Underworld map trigger data starts at CFF88, so its relative offset is 0x0122.
-The Lunar map trigger data starts at CFFDD, so its relative offset is 0x0177.
-(these offsets are relative to the beginning of this trigger data, at 0xCFE66)
-Each trigger is five bytes in size.
-For example, here's the one for Cave Magnes:
-`4A 35 8C 85 07`
-According to Yousei's editor, it's at x74, y53. In hex, that's 4A, 35.
-ff4kster says Cave Magnes 1F is grid index 140. In hex, that's 8C. We'll assume the grid index matches the map index, which isn't always true apparently.
-b0ardface said:
-    "Second last byte contains both X coordinate (lower 6 bits) and facing direction upon arrival (top 2 bits)"
-...and the tile you arrive at in Cave Magnes 1F (looking at it with ff4kster) is 5,7.
-Assuming the last byte is the Y position, this means that 0x80 is the facing direction value.
-Aexoden said:
-    "Yes, so shift the bits right 6 times"
-    "128 / 2 ^ 6 = 2"
-    "Or just think of the top two bits being "10"
-    "So the direction possibilities are going to be 0x00, 0x40, 0x80, 0xC0"
-    "up, right, down, left"
-In summary, Cave Magnes overworld map trigger is at 74, 35; it teleports you to map 140 (Cave Magnes 1F); and in that map, it places you at 5,7, facing down.
-This works slightly differently for world map event triggers (as opposed to teleport triggers as described above).
-World map event triggers still use the first two bytes for coordinates on the world map, but the third byte will be 0xFF, the fourth byte will be the event code, and the fifth byte will be 0x00.
-For example, here is the Damcyan Bombing event:
-77 3E FF 10 00
-It's located at X coordinate 0x77, Y coordinate 0x3E, it's an event (0xFF), its event code is 0x10 (Damcyan Bombing event), and the last byte is unused because it's an event trigger.
+The data for world map triggers is at CFE60-CFFFF.<br>
+The first six bytes at CFE60 contain the relative offsets (from CFE66) for Overworld, Underworld, and Lunar world maps:<br>
+`00 00 22 01 77 01`<br>
+The Overworld map trigger data starts at CFE66, so its relative offset is 0.<br>
+The Underworld map trigger data starts at CFF88, so its relative offset is 0x0122.<br>
+The Lunar map trigger data starts at CFFDD, so its relative offset is 0x0177.<br>
+(these offsets are relative to the beginning of this trigger data, at 0xCFE66)<br>
+Each trigger is five bytes in size.<br>
+For example, here's the one for Cave Magnes:<br>
+`4A 35 8C 85 07`<br>
+According to Yousei's editor, it's at x74, y53. In hex, that's 4A, 35.<br>
+ff4kster says Cave Magnes 1F is grid index 140. In hex, that's 8C. We'll assume the grid index matches the map index, which isn't always true apparently.<br>
+b0ardface said:<br>
+    "Second last byte contains both X coordinate (lower 6 bits) and facing direction upon arrival (top 2 bits)"<br>
+...and the tile you arrive at in Cave Magnes 1F (looking at it with ff4kster) is 5,7.<br>
+Assuming the last byte is the Y position, this means that 0x80 is the facing direction value.<br>
+Aexoden said:<br>
+    "Yes, so shift the bits right 6 times"<br>
+    "128 / 2 ^ 6 = 2"<br>
+    "Or just think of the top two bits being "10"<br>
+    "So the direction possibilities are going to be 0x00, 0x40, 0x80, 0xC0"<br>
+    "up, right, down, left"<br>
+In summary, Cave Magnes overworld map trigger is at 74, 35; it teleports you to map 140 (Cave Magnes 1F); and in that map, it places you at 5,7, facing down.<br>
+This works slightly differently for world map event triggers (as opposed to teleport triggers as described above).<br>
+World map event triggers still use the first two bytes for coordinates on the world map, but the third byte will be 0xFF, the fourth byte will be the event code, and the fifth byte will be 0x00.<br>
+For example, here is the Damcyan Bombing event:<br>
+77 3E FF 10 00<br>
+It's located at X coordinate 0x77, Y coordinate 0x3E, it's an event (0xFF), its event code is 0x10 (Damcyan Bombing event), and the last byte is unused because it's an event trigger.<br>
 
 Note: Teleport triggers must use the coordinates of a trigger-type tile. Using a tool like "FF4MapEdit":https://github.com/Entroper/FF4MapEdit, you can view which tiles are trigger-type tiles (in that app, they're called "Entrance" tiles). These are analogous to the trigger tiles seen in "ff4kster":https://www.romhacking.net/utilities/914/ with a red square around them or red symbols in the middle of them.
 
