@@ -24,7 +24,10 @@ Due to the nature of this document, notes will tend to be out of order (Note 2 m
 |0x0A0C80 - 0x0A0D7F|$14:8C80 - $14:8D7F|Lunar Tile Properties|Entroper
 |0x0B0000 - 0x0B01FF|$16:8000 - $16:81FF|Overworld Row Pointers|Entroper
 |0x0B0200 - 0x0B03FF|$16:8200 - $16:83FF|Underworld Row Pointers|Entroper
-|0x0B0400 - 0x0B05FF|$16:8400 - $16:85FF|Lunar Row Pointers|Entroper
+|0x0B0400 - 0x0B047F|$16:8400 - $16:847F|Lunar Row Pointers|Entroper
+|0x0B0480 - 0x0B447F|$16:8480 - $16:C47F|Overworld Tilemap|Entroper
+|0x0B4480 - 0x0B617F|$16:C480 - $16:E17F|Underworld Tilemap|Entroper
+|0x0B6180 - 0x0B6B7F|$16:E180 - $16:EB7F|Lunar Tilemap|Entroper
 |0x0CFE60 - 0x0CFFFF|$19:FE60 - $19:FFFF|World map triggers (Note 1)|Yousei
 |0x0E8000 - 0x0E9FFF|$1D:8000 - $1D:9FFF|Overworld CHR Graphics|Entroper
 |0x0EA000 - 0x0EBFFF|$1D:A000 - $1D:BFFF|Underworld CHR Graphics|Entroper
