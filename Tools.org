@@ -1,4 +1,4 @@
-This page will contain a list of useful tools, with links as applicable.
+This page contains a list of useful tools for hacking FF4.
 
 |Tool|Description|Creator|
 |---+---+-----|
