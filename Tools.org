@@ -3,4 +3,6 @@ This page will contain a list of useful tools, with links as applicable.
 |Tool|Description|Creator|
 |---+---+-----|
 |[[https://github.com/GameHackingDotOrg/FF4Hacking/blob/master/LoROM_6F_to_ROM.py][LoROM to 6F ROM]]|This Python script takes an input file containing LoROM 6F addresses (00:8000 - 6F:FFFF) and prints a list of corresponding ROM addresses (binary offsets) in hex.|Lazy Bastard (with help from b0ardface and MathOnNapkins)
+|[[https://github.com/Entroper/FF4MapEdit/releases][FF4MapEdit]]|A map editor for Final Fantasy 4.
+|Entroper
 
