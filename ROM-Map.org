@@ -8,6 +8,8 @@ Due to the nature of this document, notes will tend to be out of order (Note 2 m
 |---+---+-----|
 |0x000302|$00:8302|_set_movement_speed|Aexoden
 |0x00030C|$00:830C|vehicle_speed_data|Aexoden
+|0x00034E|$00:834E|_init_map|Aexoden
+|0x0003A4|$00:83A4|_change_map_dungeon|Aexoden
 |0x00A3EB|$01:A3EB|Maximum quantity of any item in inventory (Note 3)|Lazy Bastard
 |0x01C977|$03:C977|Number of arrows decremented by firing an arrow (Note 2)|Rynzer
 |0x0A0000 - 0x0A01FF|$14:8000 - $14:81FF|Overworld Tile Formations (Note 4)|Entroper
