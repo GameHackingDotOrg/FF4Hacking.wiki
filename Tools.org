@@ -5,5 +5,8 @@ This page will contain a list of useful tools, with links as applicable.
 |[[https://www.romhacking.net/utilities/914/][ff4kster]]|An all-in-one comprehensive ROM editor / hacking tool for FF4.|Pinkpuff
 |[[https://github.com/Entroper/FF4MapEdit/releases][FF4MapEdit]]|A map editor for Final Fantasy 4.|Entroper
 |[[https://github.com/GameHackingDotOrg/FF4Hacking/blob/master/LoROM_6F_to_ROM.py][LoROM to 6F ROM]]|This Python script takes an input file containing LoROM 6F addresses (00:8000 - 6F:FFFF) and prints a list of corresponding ROM addresses (binary offsets) in hex.|Lazy Bastard (with help from b0ardface and MathOnNapkins)
+|[[https://www.romhacking.net/utilities/26/][Lunar Address]]|An SNES address converter (LoROM to ROM, ROM to LoROM, etc).|	FuSoYa’s Niche
+
+
 
 
