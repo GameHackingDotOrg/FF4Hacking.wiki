@@ -45,7 +45,7 @@ The data (above) is in five-byte pieces.
 
 **********
 
-Distilling the data I got from b0ardface and Aexoden above, and adding what I figured out with a hex editor, Yousei's editor, and Pinkpuff's ff4kster:<br><br>
+Distilling the data I got from b0ardface, chillyfeez, and Aexoden on the subject, and adding what I figured out with a hex editor, Yousei's editor, and Pinkpuff's ff4kster:<br><br>
 
 The data for world map triggers is at CFE60-CFFFF.<br>
 The first six bytes at CFE60 contain the relative offsets (from CFE66) for Overworld, Underworld, and Lunar world maps:<br>
