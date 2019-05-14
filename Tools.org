@@ -2,6 +2,7 @@ This page contains a list of useful tools for hacking FF4.
 
 |Tool|Description|Creator|
 |---+---+-----|
+|[[https://gamehacking.org/download#section11][FF4Edit]]|A map editor for Final Fantasy 4 (largely made obsolete by FF4MapEdit).|Yousei
 |[[https://www.romhacking.net/utilities/914/][ff4kster]]|An all-in-one comprehensive ROM editor / hacking tool for FF4.|Pinkpuff
 |[[https://github.com/Entroper/FF4MapEdit/releases][FF4MapEdit]]|A map editor for Final Fantasy 4.|Entroper
 |[[https://gamehacking.org/download#section11][Geiger's Snes9x Emulator with Debugger v1.43]]|A custom version of Snes9x v1.43, with a built-in debugger. This version is included despite a later version (v1.51) having some additional features, as the newer version contains some serious bugs and stability issues.|Geiger
