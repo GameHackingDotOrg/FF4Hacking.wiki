@@ -1,4 +1,4 @@
-This info was put together by Lazy Bastard of GameHacking.org, with info and help from others as noted below.
+This info was put together by Lazy Bastard, with info and help from others as noted below.
 <br><br><br>
 	
 b0ardface said:
