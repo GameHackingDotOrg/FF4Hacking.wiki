@@ -562,6 +562,7 @@ A large portion of this map was produced by Aexoden, for which he has the follow
 |0x01A59D - 0x01A5C1|	$03:A59D - $03:A5C1|	_check slot active|	Code|	Aexoden|
 |0x01AAF2 - 0x01ABAC|	$03:AAF2 - $03:ABAC|	CODE 03AAF2|	Code|	Aexoden|
 |0x01B30D - 0x01B34E|	$03:B30D - $03:B34E|	CODE 03B30D|	Code|	Aexoden|
+|0x01C977|$03:C977|Number of arrows decremented by firing an arrow (Note 2)|Code|Rynzer|
 |0x01F94A - 0x01F95B|	$03:F94A - $03:F95B|	DATA 03F94A|	Data|	Aexoden|
 |0x01FB5D - 0x01FB73|	$03:FB5D - $03:FB73|	CODE 03FB5D|	Code|	Aexoden|
 |0x01FB74 - 0x01FB9B|	$03:FB74 - $03:FB9B|	_battle audio enable pause|	Code|	Aexoden|
@@ -1211,6 +1212,7 @@ A large portion of this map was produced by Aexoden, for which he has the follow
 |0x0CFB2C - 0x0CFBAB|	$19:FB2C - $19:FBAB|	dungeon tilemap unknown17B|	Data|	Aexoden|
 |0x0CFBAC - 0x0CFC0F|	$19:FBAC - $19:FC0F|	dungeon tilemap unknown17C|	Data|	Aexoden|
 |0x0CFC10 - 0x0CFC17|	$19:FC10 - $19:FC17|	dungeon tilemap unknown17D|	Data|	Aexoden|
+|0x0CFE60 - 0x0CFFFF|$19:FE60 - $19:FFFF|World map triggers (Note 1)|Data|Yousei|
 |0x0D8000 - 0x0DB2FF|	$1B:8000 - $1B:B2FF|	field sprite player data|	Data|	Aexoden|
 |0x0DB300 - 0x0DC67F|	$1B:B300 - $1B:C67F|	field sprite moving npc data|	Data|	Aexoden|
 |0x0DC680 - 0x0DC7FF|	$1B:C680 - $1B:C7FF|	field sprite chocobo data|	Data|	Aexoden|
