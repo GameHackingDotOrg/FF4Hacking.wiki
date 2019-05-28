@@ -1,4 +1,4 @@
-This document will contain a map of the Final Fantasy II US v1.1 unheadered ROM, which will be updated as more is discovered or shared by various hackers. Please see Notes at the bottom of this document as applicable.
+This document contains a map of the Final Fantasy II US v1.1 unheadered ROM, which will be updated as more is discovered or shared by various hackers. Please see Notes at the bottom of this document as applicable.
 <br><br>
 Due to the nature of this document, notes will tend to be out of order (Note 2 may show up in the ROM map table before Note 1, for example).
 <br><br>
