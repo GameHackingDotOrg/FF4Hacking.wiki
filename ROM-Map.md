@@ -40,7 +40,8 @@ Due to the nature of this document, notes will tend to be out of order (Note 2 m
 <br><br>
 ## Notes:
 <br>
-1. See the page on [https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Map-Triggers](World Map Triggers) for details.
+
+1. See the page on [World Map Triggers](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Map-Triggers) for details.
 <br><br>
 2. Changing this from its default value of 1 to a value of 0 will make any acquired arrows infinite.
 <br><br>
