@@ -725,16 +725,18 @@ A large portion of this map was produced by Aexoden, for which he has the follow
 |0x09FF0C - 0x09FF0E|	$13:FF0C - $13:FF0E|	battle audio track data|	Data|	Aexoden|
 |0x09FF0F - 0x09FF11|	$13:FF0F - $13:FF11|	DATA 13FF0F|	Data|	Aexoden|
 |0x09FF12 - 0x09FF39|	$13:FF12 - $13:FF39|	play song and verify|	Code|	Aexoden|
-|0x0A0000 - 0x0A01FF|	$14:8000 - $14:81FF|	tile composition overworld data|	Data|	Aexoden|
-|0x0A0200 - 0x0A03FF|	$14:8200 - $14:83FF|	tile composition underworld data|	Data|	Aexoden|
-|0x0A0400 - 0x0A05FF|	$14:8400 - $14:85FF|	tile composition moon data|	Data|	Aexoden|
-|0x0A0600 - 0x0A08FF|	$14:8600 - $14:88FF|	tiles map outdoor upper data|	Data|	Aexoden|
-|0x0A0900 - 0x0A097F|	$14:8900 - $14:897F|	overworld palette data|	Data|	Aexoden|
-|0x0A0980 - 0x0A09FF|	$14:8980 - $14:89FF|	underworld palette data|	Data|	Aexoden|
-|0x0A0A00 - 0x0A0A7F|	$14:8A00 - $14:8A7F|	moon palette data|	Data|	Aexoden|
-|0x0A0A80 - 0x0A0B7F|	$14:8A80 - $14:8B7F|	overworld tile property data|	Data|	Aexoden|
-|0x0A0B80 - 0x0A0C7F|	$14:8B80 - $14:8C7F|	underworld tile property data|	Data|	Aexoden|
-|0x0A0C80 - 0x0A0DFF|	$14:8C80 - $14:8DFF|	moon tile property data|	Data|	Aexoden|
+|0x0A0000 - 0x0A01FF|$14:8000 - $14:81FF|Overworld Tile Formations (Note 4)|Entroper|
+|0x0A0200 - 0x0A03FF|$14:8200 - $14:83FF|Underworld Tile Formations (Note 4)|Entroper|
+|0x0A0400 - 0x0A05FF|$14:8400 - $14:85FF|Lunar Tile Formations (Note 4)|Entroper|
+|0x0A0600 - 0x0A06FF|$14:8600 - $14:86FF|Overworld CHR Palettes (Note 4)|Entroper|
+|0x0A0700 - 0x0A07FF|$14:8700 - $14:87FF|Underworld CHR Palettes (Note 4)|Entroper|
+|0x0A0800 - 0x0A08FF|$14:8800 - $14:88FF|Lunar CHR Palettes (Note 4)|Entroper|
+|0x0A0900 - 0x0A097F|$14:8900 - $14:897F|Overworld Overall Palette (Note 4)|Entroper|
+|0x0A0980 - 0x0A09FF|$14:8980 - $14:89FF|Underworld Overall Palette (Note 4)|Entroper|
+|0x0A0A00 - 0x0A0A7F|$14:8A00 - $14:8A7F|Lunar Overall Palette (Note 4)|Entroper|
+|0x0A0A80 - 0x0A0B7F|$14:8A80 - $14:8B7F|Overworld Tile Properties (Note 4)|Entroper|
+|0x0A0B80 - 0x0A0C7F|$14:8B80 - $14:8C7F|Underworld Tile Properties (Note 4)|Entroper|
+|0x0A0C80 - 0x0A0D7F|$14:8C80 - $14:8D7F|Lunar Tile Properties (Note 4)|Entroper|
 |0x0A0E00 - 0x0A1DFF|	$14:8E00 - $14:9DFF|	dungeon tile property data|	Data|	Aexoden|
 |0x0A1E00 - 0x0A5DFF|	$14:9E00 - $14:DDFF|	tile composition dungeon data|	Data|	Aexoden|
 |0x0A5E00 - 0x0A6CFF|	$14:DE00 - $14:ECFF|	dungeon palette data|	Data|	Aexoden|
@@ -881,12 +883,12 @@ A large portion of this map was produced by Aexoden, for which he has the follow
 |0x0ACB55 - 0x0ACB64|	$15:CB55 - $15:CB64|	dungeon animated tiles index data|	Data|	Aexoden|
 |0x0ACB65 - 0x0ACBD2|	$15:CB65 - $15:CBD2|	copy animated tiles to vram|	Code|	Aexoden|
 |0x0ADC00 - 0x0AFFFF|	$15:DC00 - $15:FFFF|	tileset airship ship data|	Data|	Aexoden|
-|0x0B0000 - 0x0B01FF|	$16:8000 - $16:81FF|	overworld tilemap offset data|	Data|	Aexoden|
-|0x0B0200 - 0x0B03FF|	$16:8200 - $16:83FF|	underworld tilemap offset data|	Data|	Aexoden|
-|0x0B0400 - 0x0B047F|	$16:8400 - $16:847F|	moon tilemap offset data|	Data|	Aexoden|
-|0x0B0480 - 0x0B447F|	$16:8480 - $16:C47F|	overworld tilemap data|	Data|	Aexoden|
-|0x0B4480 - 0x0B617F|	$16:C480 - $16:E17F|	underworld tilemap data|	Data|	Aexoden|
-|0x0B6180 - 0x0B6B7F|	$16:E180 - $16:EB7F|	moon tilemap data|	Data|	Aexoden|
+|0x0B0000 - 0x0B01FF|$16:8000 - $16:81FF|Overworld Row Pointers (Note 4)|Entroper|
+|0x0B0200 - 0x0B03FF|$16:8200 - $16:83FF|Underworld Row Pointers (Note 4)|Entroper|
+|0x0B0400 - 0x0B047F|$16:8400 - $16:847F|Lunar Row Pointers (Note 4)|Entroper|
+|0x0B0480 - 0x0B447F|$16:8480 - $16:C47F|Overworld Tilemap (Note 4)|Entroper|
+|0x0B4480 - 0x0B617F|$16:C480 - $16:E17F|Underworld Tilemap (Note 4)|Entroper|
+|0x0B6180 - 0x0B6B7F|$16:E180 - $16:EB7F|Lunar Tilemap (Note 4)|Entroper|
 |0x0B6D80 - 0x0B787F|	$16:ED80 - $16:F87F|	battle background section tilemap data|	Data|	Aexoden|
 |0x0B7880 - 0x0B7A3F|	$16:F880 - $16:FA3F|	battle background lower tilemap data|	Data|	Aexoden|
 |0x0B7B87 - 0x0B7BAB|	$16:FB87 - $16:FBAB|	battle background dialog tiles data|	Data|	Aexoden|
@@ -1240,7 +1242,9 @@ A large portion of this map was produced by Aexoden, for which he has the follow
 |0x0E5290 - 0x0E552F|	$1C:D290 - $1C:D52F|	tileset battle background underworld data|	Data|	Aexoden|
 |0x0E5530 - 0x0E58EF|	$1C:D530 - $1C:D8EF|	tileset battle background zeromus data|	Data|	Aexoden|
 |0x0E7D00 - 0x0E7D01|	$1C:FD00 - $1C:FD01|	battle character palette data|	Data|	Aexoden|
-|0x0E8000 - 0x0ED3BF|	$1D:8000 - $1D:D3BF|	tiles map outdoor lower data|	Data|	Aexoden|
+|0x0E8000 - 0x0E9FFF|$1D:8000 - $1D:9FFF|Overworld CHR Graphics (Note 4)|Entroper|
+|0x0EA000 - 0x0EBFFF|$1D:A000 - $1D:BFFF|Underworld CHR Graphics (Note 4)|Entroper|
+|0x0EC000 - 0x0EDFFF|$1D:C000 - $1D:DFFF|Lunar CHR Graphics (Note 4)|Entroper|
 |0x0EED40 - 0x0EFFFF|	$1D:ED40 - $1D:FFFF|	tileset castle exterior data|	Data|	Aexoden|
 |0x0F0000 - 0x0F001F|	$1E:8000 - $1E:801F|	tileset offset data|	Data|	Aexoden|
 |0x0F0020 - 0x0F1567|	$1E:8020 - $1E:9567|	tileset cavern data|	Data|	Aexoden|
