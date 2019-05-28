@@ -2,6 +2,14 @@ This document will contain a map of the Final Fantasy II US v1.1 unheadered ROM,
 <br><br>
 Due to the nature of this document, notes will tend to be out of order (Note 2 may show up in the ROM map table before Note 1, for example).
 <br><br>
+A large portion of this map was produced by Aexoden, for which he has the following notes:
+<br>
+> The following is a provisional ROM map of Final Fantasy IV. It is currently automatically generated from the source files of an incomplete disassembly of the game. As such, things may be mislabeled or otherwise incorrect. Use this information at your own risk.
+
+> Labels prefixed by underscores are subroutines expected to be used within the same bank (JSR/RTS). Other subroutines should be accessed with JSL/RTL. Most data blocks are suffixed with data, but there are some scragglers that slipped through. Labels that start with CODE or DATA_ are ones that I have not bothered to accurately label yet beyond their use as code or data.
+
+<br><br>
+
 ## ROM Map
 
 |Binary Address|Mapped Address|Description|Type|Discovered By|
@@ -371,6 +379,7 @@ Due to the nature of this document, notes will tend to be out of order (Note 2 m
 |0x00992A - 0x009948|	$01:992A - $01:9948|	CODE 01992A|	Code|	Aexoden|
 |0x009956 - 0x009987|	$01:9956 - $01:9987|	CODE 019956|	Code|	Aexoden|
 |0x009988 - 0x0099BD|	$01:9988 - $01:99BD|	CODE 019988|	Code|	Aexoden|
+|0x00A3EB|$01:A3EB|Maximum quantity of any item in inventory (Note 3)|Code|Lazy Bastard|
 |0x00CC34 - 0x00CC5A|	$01:CC34 - $01:CC5A|	CODE 01CC34|	Code|	Aexoden|
 |0x00E8BD - 0x00E904|	$01:E8BD - $01:E904|	draw battle background|	Code|	Aexoden|
 |0x00E905 - 0x00E90B|	$01:E905 - $01:E90B|	_set x to a times 256|	Code|	Aexoden|
