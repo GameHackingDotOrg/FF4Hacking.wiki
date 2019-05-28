@@ -1,11 +1,11 @@
 This document will contain a map of the Final Fantasy II US v1.1 unheadered ROM, which will be updated as more is discovered or shared by various hackers. Please see Notes at the bottom of this document as applicable.
-
+<br><br>
 Due to the nature of this document, notes will tend to be out of order (Note 2 may show up in the ROM map table before Note 1, for example).
+<br><br>
+## ROM Map
 
-** ROM Map
-
-|Binary Address|LoROM Address|Description|Discovered By
-|---+---+-----|
+|Binary Address|LoROM Address|Description|Discovered By|
+|-----------|-----------|-----------|-----------|
 |0x000302|$00:8302|_set_movement_speed|Aexoden
 |0x00030C|$00:830C|vehicle_speed_data|Aexoden
 |0x00034E|$00:834E|_init_map|Aexoden
@@ -33,13 +33,18 @@ Due to the nature of this document, notes will tend to be out of order (Note 2 m
 |0x0CFE60 - 0x0CFFFF|$19:FE60 - $19:FFFF|World map triggers (Note 1)|Yousei
 |0x0E8000 - 0x0E9FFF|$1D:8000 - $1D:9FFF|Overworld CHR Graphics (Note 4)|Entroper
 |0x0EA000 - 0x0EBFFF|$1D:A000 - $1D:BFFF|Underworld CHR Graphics (Note 4)|Entroper
-|0x0EC000 - 0x0EDFFF|$1D:C000 - $1D:DFFF|Lunar CHR Graphics (Note 4)|Entroper
+|0x0EC000 - 0x0EDFFF|$1D:C000 - $1D:DFFF|Lunar CHR Graphics (Note 4)|Entroper|
 
 
 --------------------------
-
-** Notes:
-1. See the page on [[https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Map-Triggers][World Map Triggers]] for details.
+<br><br>
+## Notes:
+<br>
+1. See the page on [https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Map-Triggers](World Map Triggers) for details.
+<br><br>
 2. Changing this from its default value of 1 to a value of 0 will make any acquired arrows infinite.
+<br><br>
 3. Increasing this from its default value will allow you to carry more than 99 of a given item in any inventory slot, but you'll need to alter the routine responsible for displaying the correct character tiles if you want to be able to read any quantities over 99 in-game (otherwise they'll show up as a garbled mess).
-4. See the page on [[https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Maps][World Maps]] for details.
+<br><br>
+4. See the page on [World Maps](https://github.com/GameHackingDotOrg/FF4Hacking/wiki/World-Maps) for details.
+<br><br>
