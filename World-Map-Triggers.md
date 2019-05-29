@@ -1,16 +1,16 @@
 This info was put together by Lazy Bastard, with info and help from others as noted below.
 <br><br><br>
 	
-b0ardface said:
+b0ardface said:<br>
 	"CFE60, first six bytes are offsets to overworld/underworld/moon, CFE66-CFFFF are the triggers"
 
-chillyfeez said:
-	"World map triggers are preceded by six bytes indicating the offsets that begin overworld, underworld and moon, in that order."
-	"So you can move some triggers between worlds if you need to."
-	"Also, you can use yousei's editor to view exact trigger locations."
-	"There are at least three in the Overworld that exist but are completely unused"
-	"Two on the tower of babil"
-	"And the back half of mist (town)"
+chillyfeez said:<br>
+	"World map triggers are preceded by six bytes indicating the offsets that begin overworld, underworld and moon, in that order."<br>
+	"So you can move some triggers between worlds if you need to."<br>
+	"Also, you can use yousei's editor to view exact trigger locations."<br>
+	"There are at least three in the Overworld that exist but are completely unused"<br>
+	"Two on the tower of babil"<br>
+	"And the back half of mist (town)"<br>
 	"Also in the underworld, there are several trigger points for the tanks to attack the tower, easily repurposed"
 
 <br><br>
