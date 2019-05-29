@@ -3,7 +3,7 @@ This info was put together by Lazy Bastard, with info and help from others as no
 	
 b0ardface said:<br>
 	"CFE60, first six bytes are offsets to overworld/underworld/moon, CFE66-CFFFF are the triggers"
-
+<br><br>
 chillyfeez said:<br>
 	"World map triggers are preceded by six bytes indicating the offsets that begin overworld, underworld and moon, in that order."<br>
 	"So you can move some triggers between worlds if you need to."<br>
